@@ -28,3 +28,7 @@ npm start
 ```
 
 Run `npm test` to check the order lifecycle with a temporary database. GitHub can store the complete source and bundled assets. Running the application requires its Node server for billing, synchronization and storage.
+
+## Vercel deployment
+
+Vercel serves the prebuilt frontend from dist. In this hosted demo each browser profile has its own persistent IndexedDB store. Counter and Warehouse tabs on the same origin synchronize automatically. PDF and Excel downloads run in the browser. For shared orders across different devices, run the Node backend on a host with persistent disk.
