@@ -1,0 +1,15 @@
+services:
+  bolobill:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3000
+      BOLO_DATA: /app/data
+    volumes:
+      - bolobill-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  bolobill-data:
