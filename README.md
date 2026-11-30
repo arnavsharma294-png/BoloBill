@@ -14,6 +14,12 @@ Open **http://localhost:3000**. The app binds to `0.0.0.0` in the container and 
 
 To run without Docker, use Node.js 24 or newer and run `npm start`; the local server defaults to **http://127.0.0.1:4173**. Double-click **Start.command** on macOS for the bundled browser build.
 
+## Use Wispr Flow to create an order
+
+Install and sign in to [Wispr Flow](https://wisprflow.ai/downloads), then open the BoloBill counter. Choose **Focus for Wispr Flow**, hold your Flow dictation shortcut, and speak the order or correction. Flow inserts its cleaned-up transcript into the focused order box. BoloBill turns Flow's desktop paste insertion into a draft automatically; check the quantities and total before confirming the bill. If your Flow setup inserts text without a paste event, use **Apply to order** after dictating.
+
+Wispr Flow works at the operating-system level wherever a text field is focused, so BoloBill does not require a Flow API key or account integration. For setup and shortcut details, see [Wispr Flow's first-dictation guide](https://docs.wisprflow.ai/articles/6409258247-starting-your-first-dictation). The browser microphone remains available as an alternate input under **Use the browser microphone instead**.
+
 ## Try a complete order
 
 1. Open the counter in Chrome. Choose English or Hindi and allow microphone access, or type the order.
